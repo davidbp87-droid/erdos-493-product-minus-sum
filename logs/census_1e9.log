@@ -1,0 +1,20 @@
+K=3 X=1000000000 progressions=1422714 marks=29064651395 cpu_seconds=49.63 exceptions=8176 largest_exception=999600741
+  <= 10: exceptions=7 largest=9
+  <= 100: exceptions=32 largest=96
+  <= 1000: exceptions=114 largest=999
+  <= 10000: exceptions=321 largest=9942
+  <= 100000: exceptions=822 largest=99936
+  <= 1000000: exceptions=1793 largest=999801
+  <= 10000000: exceptions=3392 largest=9972984
+  <= 100000000: exceptions=5590 largest=99925299
+  <= 1000000000: exceptions=8176 largest=999600741
+K=4 X=1000000000 progressions=10002620 marks=43753021279 cpu_seconds=85.81 exceptions=1756 largest_exception=20813888
+  <= 10: exceptions=10 largest=10
+  <= 100: exceptions=70 largest=100
+  <= 1000: exceptions=320 largest=999
+  <= 10000: exceptions=908 largest=9968
+  <= 100000: exceptions=1488 largest=99370
+  <= 1000000: exceptions=1723 largest=976028
+  <= 10000000: exceptions=1755 largest=3810540
+  <= 100000000: exceptions=1756 largest=20813888
+  <= 1000000000: exceptions=1756 largest=20813888

@@ -1,0 +1,7 @@
+{
+ "k3": {"X": 1000000000, "exceptions": 8176, "largest_exception": 999600741,
+        "counts_by_decade": {"1e6": 1793, "1e7": 3392, "1e8": 5590, "1e9": 8176}},
+ "k4": {"X": 1000000000, "exceptions": 1756, "largest_exception": 20813888,
+        "counts_by_decade": {"1e6": 1723, "1e7": 1755, "1e8": 1756, "1e9": 1756},
+        "only_exception_above_3810540_up_to_1e9": 20813888}
+}

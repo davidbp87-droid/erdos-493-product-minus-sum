@@ -1,0 +1,27 @@
+k=3: independent census to 10^6 agrees (1793 exceptions)
+k=3: all 822 exceptions <=10^5 confirmed by per-n solver
+k=3: witness/non-witness dichotomy verified for all n<=2000
+  k=3 <= 10: exceptions=7 largest=9
+  k=3 <= 100: exceptions=32 largest=96
+  k=3 <= 1000: exceptions=114 largest=999
+  k=3 <= 10000: exceptions=321 largest=9942
+  k=3 <= 100000: exceptions=822 largest=99936
+  k=3 <= 1000000: exceptions=1793 largest=999801
+  k=3 <= 10000000: exceptions=3392 largest=9972984
+  k=3 <= 100000000: exceptions=5590 largest=99925299
+  k=3 <= 1000000000: exceptions=8176 largest=999600741
+k=3: negative controls (inserted/deleted exception) detected
+k=4: independent census to 10^6 agrees (1723 exceptions)
+k=4: all 1488 exceptions <=10^5 confirmed by per-n solver
+k=4: witness/non-witness dichotomy verified for all n<=2000
+  k=4 <= 10: exceptions=10 largest=10
+  k=4 <= 100: exceptions=70 largest=100
+  k=4 <= 1000: exceptions=320 largest=999
+  k=4 <= 10000: exceptions=908 largest=9968
+  k=4 <= 100000: exceptions=1488 largest=99370
+  k=4 <= 1000000: exceptions=1723 largest=976028
+  k=4 <= 10000000: exceptions=1755 largest=3810540
+  k=4 <= 100000000: exceptions=1756 largest=20813888
+  k=4 <= 1000000000: exceptions=1756 largest=20813888
+k=4: negative controls (inserted/deleted exception) detected
+PASS
