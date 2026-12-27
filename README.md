@@ -85,3 +85,11 @@ SHA256SUMS covers all files.
 Work authorized by David Balsa <davidbp87@gmail.com>, who did not
 personally check the mathematics. Produced with AI assistance:
 Muse (Meta) Spark 1.3. Not peer reviewed. Publication consent: yes.
+
+## Reviewer note (2026-12-27)
+
+The Erdős Problem a Day reviewer reproduced the k=3 list in full and
+the k=4 list to 10^8 (rerun to 10^9 agreeing), and suggested that
+submitting the two exception sequences to OEIS would be a sensible
+home for them. That suggestion is the reviewer's, cited here; no OEIS
+submission is claimed.
